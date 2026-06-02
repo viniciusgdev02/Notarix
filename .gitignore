@@ -1,0 +1,36 @@
+# .NET build outputs
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+
+# IDE
+.vs/
+.vscode/*
+!.vscode/launch.json
+!.vscode/tasks.json
+*.user
+*.suo
+
+# NuGet
+*.nupkg
+packages/
+
+# Logs e temporários
+*.log
+*.tmp
+*.bak
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Publicação
+publish/
+*.publish.xml
+
+# Configuração local com credenciais (NUNCA commitar)
+appsettings.Local.json
+appsettings.*.local.json
